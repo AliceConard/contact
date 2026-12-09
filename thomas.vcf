@@ -4,10 +4,7 @@ N:Torbeyns;Thomas;;;
 FN:Thomas Torbeyns
 ORG:Alice Conard
 TITLE:Production
-item1.EMAIL;TYPE=INTERNET:thomas@aliceconard.com
-item1.X-ABLabel:Production
-item2.X-ABLabel:Production
-item3.URL:https://aliceconard.com
-item3.X-ABLabel:Site d'Alice
-NOTE:Booking d'Alice Conard, humoriste (stand-up et impro)
+EMAIL;TYPE=INTERNET:thomas@aliceconard.com
+URL:https://aliceconard.com
+NOTE:Production d'Alice Conard, humoriste (stand-up et impro)
 END:VCARD
