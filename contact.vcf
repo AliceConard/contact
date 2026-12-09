@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Conard;Alice;;;
+FN:Alice Conard
+ORG:Alice Conard
+TITLE:Humoriste · Booking
+EMAIL;TYPE=WORK:thomas@aliceconard.com
+TEL;TYPE=WORK:+32 4xx xx xx xx
+EMAIL;TYPE=WORK:adresse-de-juliette
+URL:https://aliceconard.com
+END:VCARD
