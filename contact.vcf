@@ -1,11 +1,14 @@
 BEGIN:VCARD
 VERSION:3.0
-N:Conard;Alice;;;
-FN:Alice Conard
+N:Leveau;Juliette;;;
+FN:Juliette Leveau
 ORG:Alice Conard
-TITLE:Humoriste · Booking
-EMAIL;TYPE=WORK:thomas@aliceconard.com
-TEL;TYPE=WORK:+32 4xx xx xx xx
-EMAIL;TYPE=WORK:adresse-de-juliette
-URL:https://aliceconard.com
+TITLE:Booking
+item1.EMAIL;TYPE=INTERNET:juliette@aliceconard.com
+item1.X-ABLabel:Booking
+item2.TEL:+32 472 80 28 00
+item2.X-ABLabel:Booking
+item3.URL:https://aliceconard.com
+item3.X-ABLabel:Site d'Alice
+NOTE:Booking d'Alice Conard, humoriste (stand-up et impro)
 END:VCARD
